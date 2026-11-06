@@ -19,14 +19,16 @@ The 1.2 splits in two. One whole person is a decision: hire one more and it move
 People come in whole people. Demand does not come in whole anything.
 
 So the people carry the 0.2. They work above their rating, or work waits until it ages out. Neither leaves a transaction behind, so nothing built from transactions shows it to management.
- It can still be worked out
+
+## It can still be worked out
 
 Management cannot see the 0.2. It can still work out how big it is.
 
 Transactions cannot show it, so no calculation built on transactions finds it. The only one that works starts where the team lead stands: what was committed (four people), the whole unit it comes in (one person at a time), and the demand, given honestly as a range. That whole unit is the modulus, which is where process-modulus gets its name. Divide the demand by it, and what is left over is the part no decision reaches.
 
 That is how management learns how busy the people are. It never learns it directly and never by digging. It works it out from figures the team leads already gave. And what stays unknown is smaller than people expect. The size of the gap is known. Only its split is missing: how much the people absorbed, and how much work waited.
-What a business files
+
+## What a business files
 
 process-modulus is an XML schema for writing this down. A filing is a business describing itself one layer at a time. A layer is a demand, the supply that meets it, and what the division leaves. 
 
@@ -45,7 +47,8 @@ Who carries it? The filing names who hold the remainder, each with a share, in f
 The team working above its rating is people. The work that waited until it aged out is unrealized. Those two are the load nobody sees, and here they have names. The platform team files both, because its own slack says queued work survives a while and some of it ages out. Filing only people would say the team absorbed all of it.
 
 A blank says which blank it is. None means somebody looked and there is nothing. Unmeasured means nobody measured it. Not applicable means the question does not arise here. An empty cell spells all three the same way, and the reader has to guess which one it meant. For the platform team, the size of the gap is worked out from the filing, and the split between the people and the waiting work is unmeasured. Nobody has measured the hours absorbed above the establishment, and the filing says so instead of writing a zero.
-Cycles nest again
+
+## Cycles nest again
 
 Businesses nest. A group composes its members, and a holding composes the group. Each level is a cycle around the one below.
 
@@ -54,7 +57,8 @@ A composition is a filing too, signed by the parent. It says which of its member
 One cycle further up, the holding meets units that do not match. The US member counts GPUs and the holding counts GPU-hours. A month is 672 to 744 hours, so the conversion is itself a range, and so is every figure it converts.
 
 A window is carried through a composition and never added. Each member's line is live 5 days a week. Added together, they would say the line runs 10 days a week. 
-The relational calculator
+
+## The relational calculator
 
 A validator checks the shape of a document. It cannot compare one element with another, or one document with another. Those rules need a calculator that works in relations.
 
