@@ -34,15 +34,15 @@ The unit is a choice. The same team counted in people and counted in on-call wee
 
 What was committed, and what happened. Every supply is filed twice. The nameplate is what was committed, before the work. The jagged record is what happened, and its draw is what the supply actually served. Where the draw sits on the nameplate, the excess went unserved. Where it sits above, somebody absorbed it. Without the second record, a reader would take the commitment for what happened.
 
-Whole units, and the time they run. Inside each of those, a supply divides two ways. In amount, it comes in whole units. The filing says who could change that unit: nobody (one person is one person), a counterparty, or the business itself. It also says who could hold a different number of them, and that answer is what makes a one-person shortfall a decision rather than a constraint. In time, a supply may run on a period and be live for only part of it. A shift line committed at 10 shifts a week is live 5 days of each week. Without that window, a reader would assume all seven days.
+Whole units, and the time they run. Inside each of those, a supply divides two ways. In amount, it comes in whole units. The filing says who could change that unit: nobody (one person is one person), a counterparty, or the business itself. It also says who could hold a different number of them, and that answer is what makes a one-person shortfall a decision rather than a constraint. In time, a supply may run on a period and be live for only part of it. A shift line committed to 10 shifts a week is live 5 days of each week. Without that window, a reader would assume all seven days.
 
-The demand is a range. It is filed as low, most likely and high, with who stands behind it and what would narrow it. The platform team's narrows when support interrupts are time-recorded instead of estimated. A single figure would hide whether 5.2 is a measurement or a guess.
+The demand is a range. It is filed as low, most likely, and high, with who stands behind it and what would narrow it. The platform team's narrows when support interrupts are time-recorded instead of estimated. A single figure would hide whether 5.2 is a measurement or a guess.
 
 The fit. Every remainder lands in one of three places. It is clearance when the supply covers the demand wherever demand lands, interference when it falls short wherever demand lands, and transition when it depends on where demand lands. These are ISO 286's fit classes, the ones engineers use for a shaft in a hole, adopted as published. The platform team is in interference.
 
-Who carries it. The filing names who holds the remainder, each with a share, in five kinds: booked, counterparty, customer, people and unrealised. Only booked leaves a transaction. 
+Who carries it? The filing names who hold the remainder, each with a share, in five kinds: booked, counterparty, customer, people and unrealized. Only booked leaves a transaction. 
 
-The team working above its rating is people. The work that waited until it aged out is unrealised. Those two are the load nobody sees, and here they have names. The platform team files both, because its own slack says queued work survives a while and some of it ages out. Filing only people would say the team absorbed all of it.
+The team working above its rating is people. The work that waited until it aged out is unrealized. Those two are the load nobody sees, and here they have names. The platform team files both, because its own slack says queued work survives a while and some of it ages out. Filing only people would say the team absorbed all of it.
 
 A blank says which blank it is. None means somebody looked and there is nothing. Unmeasured means nobody measured it. Not applicable means the question does not arise here. An empty cell spells all three the same way, and the reader has to guess which one it meant. For the platform team, the size of the gap is worked out from the filing, and the split between the people and the waiting work is unmeasured. Nobody has measured the hours absorbed above the establishment, and the filing says so instead of writing a zero.
 Cycles nest again
@@ -81,7 +81,8 @@ The queries walk one question at a time, each built on the one before:
 The walk ends on the whole structure. One query lists every rule the schema states, how many rows it examined, and how many broke it. A rule that examined nothing still gets its row, so an empty column means something. Another lists every class of every classification. Each class is either exercised, reached by a document, or open, with the reason no document has reached it yet.
 
 On the filings, nothing broke. Every rule has its row and every class has its standing. That is the proof, and anyone can run it again.
-Calibrated language
+
+## Calibrated language
 
 The part I care about most is the language.
 
